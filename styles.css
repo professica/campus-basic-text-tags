@@ -15,12 +15,20 @@
 
 body{
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering */
+    align-items: center;     /* horizontal centering for direct children */
+    box-sizing: border-box;
+    padding: 1rem;
 }
 
 header, footer{
     text-align: center;
     padding: 1.5rem;
     background-color: var(--lt-gray);
+    width: 100%; /* keep header/footer full-width while centering their content */
 }
 
 h1, h2, h3{
@@ -42,6 +50,18 @@ h3{
 p{
     max-width: 65ch;
     margin: 1rem auto;
+    text-align: left; /* keep paragraph text readable */
+}
+
+/* make main content constrained and centered */
+main{
+    width: 100%;
+    max-width: 900px;
+}
+
+/* center block-level sections inside main */
+main > section{
+    display: block;
 }
 
 code{
